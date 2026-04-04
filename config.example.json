@@ -1,0 +1,8 @@
+{
+  "port": 3000,
+  "target": "https://api.openai.com",
+  "mappings": {
+    "mcs-5": "claude-sonnet-4-6",
+    "mcs-3": "claude-haiku-4-5"
+  }
+}

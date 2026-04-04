@@ -1,0 +1,13 @@
+{
+  "name": "model-name-convert",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch run src/index.ts",
+    "build": "bun build --compile --minify --sourcemap=none src/index.ts --outfile dist/model-proxy"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
